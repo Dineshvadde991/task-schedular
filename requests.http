@@ -1,0 +1,64 @@
+### Create Task
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "Generate Report",
+  "priority": 8
+}
+
+### Create Another Task
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "Database Backup",
+  "priority": 10
+}
+
+### Create Third Task
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "Send Email",
+  "priority": 3
+}
+
+### Get All Tasks
+GET http://localhost:8080/tasks
+
+### Priority Test - Low Priority
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "Low Priority Task",
+  "priority": 1
+}
+
+### Priority Test - High Priority
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "High Priority Task",
+  "priority": 100
+}
+### Priority Test - Low Priority
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "Low Priority Task",
+  "priority": 1
+}
+
+### Priority Test - High Priority
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "name": "High Priority Task",
+  "priority": 10
+}
